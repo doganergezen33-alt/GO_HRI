@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# participant data: never commit
+logs/
+# KataGo program and network (install locally)
+katago/*
+!katago/analysis.cfg
